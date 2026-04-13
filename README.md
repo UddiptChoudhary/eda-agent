@@ -104,3 +104,4 @@ eda-agent/
 ├── prompts.py      # System prompt + report prompt
 └── requirements.txt
 ```
+local deployment requires Ollama running. The live demo won't work without it
