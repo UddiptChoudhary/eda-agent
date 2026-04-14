@@ -69,8 +69,8 @@ streamlit run app.py
 
 | Layer | Technology |
 |-------|-----------|
-| LLM | Gemini 1.5 Flash (Google AI Studio) |
-| Agent Loop | Native Gemini Function Calling |
+| LLM | Mistral (via Ollama, local) |
+| Agent Loop | Hardcoded pipeline + Mistral for insight generation |
 | Data | Pandas |
 | Visualizations | Matplotlib + Seaborn |
 | UI | Streamlit |
